@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La multi ani de 8 Martie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero reveal">
+      <p class="pill">8 Martie Special</p>
+      <h1>La multi ani de 8 Martie!</h1>
+      <p class="subtitle">Comitetul oficial de felicitari a sosit.</p>
+
+      <figure class="photo-wrap">
+        <img src="image.png" alt="Doi baieti trimit felicitari de Ziua Femeii" />
+        <figcaption>Aceasta delegatie transmite felicitari premium.</figcaption>
+      </figure>
+
+      <button class="btn" id="open-surprise" type="button">Deschide surpriza</button>
+    </section>
+
+    <section class="card reveal" id="official-card">
+      <h2>Anunt oficial</h2>
+      <p>
+        Acesti doi baieti va felicita cu mult respect, zambet si energie buna.
+        Astazi sarbatorim femeile minunate care fac lumea mai frumoasa.
+      </p>
+      <span class="stamp">100% aprobat pentru zambete</span>
+      <p class="signature">Signed by boys</p>
+    </section>
+
+    <section class="compliments reveal">
+      <h2>Mesajul zilei</h2>
+      <p id="compliment-text" aria-live="polite"></p>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </section>
+
+    <section class="api-zone reveal">
+      <h2>Doza dinamica: pisici + cute</h2>
+      <p>Aducem live o poza random cu pisica si un mesaj dragut, ca sa fie mereu altceva.</p>
+      <div class="api-grid">
+        <article class="api-card">
+          <h3>Pisica momentului</h3>
+          <img id="cat-image" alt="Pisica random draguta" />
+        </article>
+        <article class="api-card">
+          <h3>Cute fact</h3>
+          <p id="cute-text" aria-live="polite">Se incarca ceva cute...</p>
+        </article>
+      </div>
+      <button class="btn" id="api-refresh" type="button">Mai vreau una</button>
+    </section>
+
+    <section class="closing reveal">
+      <h2>Cu drag</h2>
+      <p>
+        La multi ani tuturor fetelor si femeilor minunate! Va dorim sanatate,
+        iubire, impliniri si cat mai multe motive de zambet.
+      </p>
+      <p class="signature">Signed by boys</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
